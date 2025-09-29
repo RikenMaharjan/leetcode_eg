@@ -5,5 +5,4 @@
 #include <unordered_map>
 
 std::vector<int> twoSum(std::vector<int>& nums, int target);
-
 #endif // _TWO_SUM_H_       
